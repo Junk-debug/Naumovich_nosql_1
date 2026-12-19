@@ -1,0 +1,517 @@
+
+=== Завдання 1. Треки для вечірки ===
+Документів: 7311, унікальних треків: 5328
+Топ-10 за популярністю:
+{
+  track_name: 'Calm Down (with Selena Gomez)',
+  popularity: 92,
+  artists: [
+    'Rema',
+    'Selena Gomez'
+  ],
+  duration_sec: 239.3,
+  danceability: 0.801,
+  energy: 0.806
+}
+{
+  track_name: 'LOKERA',
+  popularity: 91,
+  artists: [
+    'Rauw Alejandro',
+    'Lyanno',
+    'Brray'
+  ],
+  duration_sec: 195.3,
+  danceability: 0.834,
+  energy: 0.828
+}
+{
+  track_name: 'Party',
+  popularity: 90,
+  artists: [
+    'Bad Bunny',
+    'Rauw Alejandro'
+  ],
+  duration_sec: 227.6,
+  danceability: 0.829,
+  energy: 0.799
+}
+{
+  track_name: 'About Damn Time',
+  popularity: 89,
+  artists: [
+    'Lizzo'
+  ],
+  duration_sec: 191.8,
+  danceability: 0.836,
+  energy: 0.743
+}
+{
+  track_name: 'LA INOCENTE',
+  popularity: 89,
+  artists: [
+    'Mora',
+    'Feid'
+  ],
+  duration_sec: 202.2,
+  danceability: 0.757,
+  energy: 0.789
+}
+{
+  track_name: 'One Kiss (with Dua Lipa)',
+  popularity: 89,
+  artists: [
+    'Calvin Harris',
+    'Dua Lipa'
+  ],
+  duration_sec: 214.8,
+  danceability: 0.791,
+  energy: 0.862
+}
+{
+  track_name: 'Bad Habits',
+  popularity: 88,
+  artists: [
+    'Ed Sheeran'
+  ],
+  duration_sec: 230.7,
+  danceability: 0.807,
+  energy: 0.893
+}
+{
+  track_name: 'Believer',
+  popularity: 88,
+  artists: [
+    'Imagine Dragons'
+  ],
+  duration_sec: 204.3,
+  danceability: 0.776,
+  energy: 0.78
+}
+{
+  track_name: 'La Llevo Al Cielo (Ft. Ñengo Flow)',
+  popularity: 88,
+  artists: [
+    'Chris Jedi',
+    'Anuel AA',
+    'Chencho Corleone',
+    'Ñengo Flow'
+  ],
+  duration_sec: 254.9,
+  danceability: 0.795,
+  energy: 0.845
+}
+{
+  track_name: "Beggin'",
+  popularity: 86,
+  artists: [
+    'Måneskin'
+  ],
+  duration_sec: 211.6,
+  danceability: 0.714,
+  energy: 0.8
+}
+
+=== Завдання 2. Виконавці, у яких усі треки популярні ===
+{
+  artist: 'Harry Styles',
+  tracks_count: 3,
+  min_popularity: 89,
+  avg_popularity: 92
+}
+{
+  artist: 'Olivia Rodrigo',
+  tracks_count: 5,
+  min_popularity: 86,
+  avg_popularity: 87.4
+}
+{
+  artist: 'IVE',
+  tracks_count: 3,
+  min_popularity: 79,
+  avg_popularity: 84
+}
+{
+  artist: 'Morgan Wallen',
+  tracks_count: 3,
+  min_popularity: 81,
+  avg_popularity: 83.3
+}
+{
+  artist: 'One Direction',
+  tracks_count: 5,
+  min_popularity: 80,
+  avg_popularity: 83
+}
+{
+  artist: 'Lil Nas X',
+  tracks_count: 8,
+  min_popularity: 77,
+  avg_popularity: 82.8
+}
+{
+  artist: 'Måneskin',
+  tracks_count: 5,
+  min_popularity: 76,
+  avg_popularity: 82.6
+}
+{
+  artist: 'TV Girl',
+  tracks_count: 3,
+  min_popularity: 80,
+  avg_popularity: 81.7
+}
+{
+  artist: 'Mora',
+  tracks_count: 6,
+  min_popularity: 69,
+  avg_popularity: 80.3
+}
+{
+  artist: 'Luke Combs',
+  tracks_count: 3,
+  min_popularity: 79,
+  avg_popularity: 80.3
+}
+{
+  artist: 'Maroon 5',
+  tracks_count: 3,
+  min_popularity: 70,
+  avg_popularity: 79.7
+}
+{
+  artist: 'Mitski',
+  tracks_count: 6,
+  min_popularity: 75,
+  avg_popularity: 78.3
+}
+{
+  artist: 'Mark Ronson',
+  tracks_count: 3,
+  min_popularity: 74,
+  avg_popularity: 78.3
+}
+{
+  artist: 'LE SSERAFIM',
+  tracks_count: 4,
+  min_popularity: 75,
+  avg_popularity: 78
+}
+{
+  artist: 'Beach Bunny',
+  tracks_count: 3,
+  min_popularity: 73,
+  avg_popularity: 78
+}
+{
+  artist: 'Shubh',
+  tracks_count: 5,
+  min_popularity: 69,
+  avg_popularity: 77.8
+}
+{
+  artist: 'SZA',
+  tracks_count: 4,
+  min_popularity: 65,
+  avg_popularity: 77.8
+}
+{
+  artist: 'Jhay Cortez',
+  tracks_count: 3,
+  min_popularity: 75,
+  avg_popularity: 77.7
+}
+{
+  artist: 'Mother Mother',
+  tracks_count: 3,
+  min_popularity: 76,
+  avg_popularity: 77.3
+}
+{
+  artist: 'Tiago PZK',
+  tracks_count: 4,
+  min_popularity: 72,
+  avg_popularity: 77
+}
+
+=== Завдання 3. Нетипові треки ===
+Жанрів із нетиповими треками: 112, усього нетипових треків: 3506
+Перші 3 жанри (по 3 треки на жанр для стислості):
+{
+  outlier_tracks: [
+    {
+      _id: ObjectId('6b266c5ca85dbfc04baadc7b'),
+      track_name: 'Fast Car',
+      popularity: 61,
+      artists: [
+        'Boyce Avenue',
+        'Kina Grannis'
+      ],
+      audio_features: {
+        tempo: 204.961
+      }
+    },
+    {
+      _id: ObjectId('6b266c5ca85dbfc04baadd02'),
+      track_name: 'Running Up That Hill (A Deal With God) - Acoustic',
+      popularity: 51,
+      artists: [
+        'Jonah Baker'
+      ],
+      audio_features: {
+        tempo: 203.816
+      }
+    },
+    {
+      _id: ObjectId('6b266c5ca85dbfc04baadd2c'),
+      track_name: 'Wanted Man',
+      popularity: 59,
+      artists: [
+        'Mat Kearney'
+      ],
+      audio_features: {
+        tempo: 203.651
+      }
+    }
+  ],
+  avg_tempo: 119,
+  genre: 'acoustic',
+  outlier_threshold: 178.5,
+  outliers_count: 34
+}
+{
+  outlier_tracks: [
+    {
+      _id: ObjectId('6b266c5ca85dbfc04baadf3a'),
+      track_name: 'Makoti',
+      popularity: 0,
+      artists: [
+        'Hugh Masekela'
+      ],
+      audio_features: {
+        tempo: 220.081
+      }
+    },
+    {
+      _id: ObjectId('6b266c5ca85dbfc04baadf73'),
+      track_name: 'Makoti',
+      popularity: 0,
+      artists: [
+        'Hugh Masekela'
+      ],
+      audio_features: {
+        tempo: 220.081
+      }
+    },
+    {
+      _id: ObjectId('6b266c5ca85dbfc04baadf6b'),
+      track_name: 'Makoti',
+      popularity: 0,
+      artists: [
+        'Hugh Masekela'
+      ],
+      audio_features: {
+        tempo: 220.081
+      }
+    }
+  ],
+  avg_tempo: 119.2,
+  genre: 'afrobeat',
+  outlier_threshold: 171.8,
+  outliers_count: 50
+}
+{
+  outlier_tracks: [
+    {
+      _id: ObjectId('6b266c5ca85dbfc04baae638'),
+      track_name: 'Laberintos',
+      popularity: 46,
+      artists: [
+        'División Minúscula'
+      ],
+      audio_features: {
+        tempo: 215.513
+      }
+    },
+    {
+      _id: ObjectId('6b266c5ca85dbfc04baae503'),
+      track_name: 'Ella Debe Estar Tan Linda',
+      popularity: 48,
+      artists: [
+        'Patricio Rey y sus Redonditos de Ricota'
+      ],
+      audio_features: {
+        tempo: 205.911
+      }
+    },
+    {
+      _id: ObjectId('6b266c5ca85dbfc04baae322'),
+      track_name: "It's The End Of The World As We Know It (And I Feel Fine)",
+      popularity: 0,
+      artists: [
+        'R.E.M.'
+      ],
+      audio_features: {
+        tempo: 205.528
+      }
+    }
+  ],
+  avg_tempo: 124.6,
+  genre: 'alt-rock',
+  outlier_threshold: 183.1,
+  outliers_count: 26
+}
+Жанри з найбільшою кількістю нетипових треків:
+  dancehall: 81 (avg 112.9, поріг 171.4)
+  opera: 65 (avg 105.6, поріг 167.3)
+  electro: 62 (avg 120.8, поріг 175.7)
+  j-dance: 62 (avg 114.9, поріг 175.1)
+  edm: 58 (avg 122, поріг 166.6)
+
+=== Завдання 4. Треки для фонової роботи ===
+Документів: 9324, унікальних треків: 8311
+Топ-10 унікальних треків за популярністю (жанри дубліката зібрані в масив):
+{
+  track_name: 'everything i wanted',
+  artists: [
+    'Billie Eilish'
+  ],
+  popularity: 86,
+  genres: [
+    'electro'
+  ],
+  loudness: -14.454,
+  speechiness: 0.0994,
+  instrumentalness: 0.657
+}
+{
+  track_name: 'Clean White Noise - Loopable with no fade',
+  artists: [
+    'White Noise Baby Sleep',
+    'White Noise for Babies'
+  ],
+  popularity: 85,
+  genres: [
+    'sleep'
+  ],
+  loudness: -28.46,
+  speechiness: 0,
+  instrumentalness: 1
+}
+{
+  track_name: 'Experience',
+  artists: [
+    'Ludovico Einaudi',
+    'Daniel Hope',
+    'I Virtuosi Italiani'
+  ],
+  popularity: 79,
+  genres: [
+    'classical',
+    'ambient'
+  ],
+  loudness: -10.634,
+  speechiness: 0.0376,
+  instrumentalness: 0.961
+}
+{
+  track_name: 'Show Me How',
+  artists: [
+    'Men I Trust'
+  ],
+  popularity: 79,
+  genres: [
+    'indie',
+    'indie-pop'
+  ],
+  loudness: -11.997,
+  speechiness: 0.0415,
+  instrumentalness: 0.534
+}
+{
+  track_name: 'K.',
+  artists: [
+    'Cigarettes After Sex'
+  ],
+  popularity: 78,
+  genres: [
+    'indie-pop',
+    'indie',
+    'ambient'
+  ],
+  loudness: -10.261,
+  speechiness: 0.0265,
+  instrumentalness: 0.846
+}
+{
+  track_name: 'i was all over her',
+  artists: [
+    'salvia palth'
+  ],
+  popularity: 77,
+  genres: [
+    'emo',
+    'indie-pop'
+  ],
+  loudness: -12.835,
+  speechiness: 0.0292,
+  instrumentalness: 0.853
+}
+{
+  track_name: 'Blondie',
+  artists: [
+    'Current Joys'
+  ],
+  popularity: 76,
+  genres: [
+    'indie-pop'
+  ],
+  loudness: -12.561,
+  speechiness: 0.0396,
+  instrumentalness: 0.899
+}
+{
+  track_name: 'Cry',
+  artists: [
+    'Cigarettes After Sex'
+  ],
+  popularity: 76,
+  genres: [
+    'indie',
+    'ambient',
+    'indie-pop'
+  ],
+  loudness: -10.449,
+  speechiness: 0.0278,
+  instrumentalness: 0.678
+}
+{
+  track_name: 'Losing Interest',
+  artists: [
+    'itssvd',
+    'Shiloh Dynasty'
+  ],
+  popularity: 76,
+  genres: [
+    'sad',
+    'chill'
+  ],
+  loudness: -13.295,
+  speechiness: 0.0898,
+  instrumentalness: 0.87
+}
+{
+  track_name: 'Anchor',
+  artists: [
+    'Novo Amor'
+  ],
+  popularity: 75,
+  genres: [
+    'ambient',
+    'indie',
+    'folk'
+  ],
+  loudness: -11.475,
+  speechiness: 0.0308,
+  instrumentalness: 0.884
+}

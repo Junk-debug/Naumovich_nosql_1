@@ -1,0 +1,86 @@
+Індекси на старті: ["_id_"]
+
+=== Завдання 1 ===
+
+--- Запит 1 БЕЗ індексу ---
+{
+  winningPlan: 'SORT <- COLLSCAN',
+  rejectedPlans: 0,
+  nReturned: 354,
+  totalKeysExamined: 0,
+  totalDocsExamined: 113999,
+  executionTimeMillis: 498
+}
+
+--- Запит 1 З індексом genre_popularity_danceability ---
+{
+  winningPlan: 'FETCH <- IXSCAN(genre_popularity_danceability)',
+  rejectedPlans: 0,
+  nReturned: 354,
+  totalKeysExamined: 412,
+  totalDocsExamined: 354,
+  executionTimeMillis: 2
+}
+
+--- Запит 1 з альтернативним індексом (hint, E-R-S порядок) ---
+{
+  winningPlan: 'FETCH <- SORT <- IXSCAN(genre_danceability_popularity)',
+  rejectedPlans: 0,
+  nReturned: 354,
+  totalKeysExamined: 354,
+  totalDocsExamined: 354,
+  executionTimeMillis: 3
+}
+
+=== Завдання 2 ===
+
+--- Запит 2 БЕЗ індексу ---
+{
+  winningPlan: 'COLLSCAN',
+  rejectedPlans: 0,
+  nReturned: 16141,
+  totalKeysExamined: 0,
+  totalDocsExamined: 113999,
+  executionTimeMillis: 631
+}
+
+--- Запит 2 З індексом explicit_instrumentalness_speechiness ---
+{
+  winningPlan: 'FETCH <- IXSCAN(explicit_instrumentalness_speechiness)',
+  rejectedPlans: 0,
+  nReturned: 16141,
+  totalKeysExamined: 16602,
+  totalDocsExamined: 16141,
+  executionTimeMillis: 211
+}
+Вибірковість умов (кількість документів):
+{
+  'explicit=false': 104252,
+  'instrumentalness>0.5': 18850,
+  'speechiness<0.1': 90814,
+  'усі три': 16141
+}
+
+=== Завдання 3 ===
+
+--- Запит 3 як у завданні (без проєкції) ---
+{
+  winningPlan: 'FETCH <- IXSCAN(genre_popularity_danceability)',
+  rejectedPlans: 0,
+  nReturned: 317,
+  totalKeysExamined: 317,
+  totalDocsExamined: 317,
+  executionTimeMillis: 0
+}
+
+--- Запит 3 з проєкцією лише на поля індексу, без _id ---
+{
+  winningPlan: 'PROJECTION_COVERED <- IXSCAN(genre_popularity_danceability)',
+  rejectedPlans: 0,
+  nReturned: 317,
+  totalKeysExamined: 317,
+  totalDocsExamined: 0,
+  executionTimeMillis: 0
+}
+
+Підсумкові індекси: ["_id_","genre_popularity_danceability","explicit_instrumentalness_speechiness"]
